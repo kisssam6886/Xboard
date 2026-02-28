@@ -17,6 +17,7 @@
   <script type="module" crossorigin src="/assets/admin/assets/index.js"></script>
   <link rel="stylesheet" crossorigin href="/assets/admin/assets/index.css" />
   <link rel="stylesheet" crossorigin href="/assets/admin/assets/vendor.css">
+  <link rel="stylesheet" crossorigin href="/assets/admin/assets/custom.css?v={{ $version }}" />
   <script src="/assets/admin/locales/en-US.js"></script>
   <script src="/assets/admin/locales/zh-CN.js"></script>
   <script src="/assets/admin/locales/ko-KR.js"></script>

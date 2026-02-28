@@ -1,0 +1,73 @@
+:root {
+  --ui-bg: #f4f7fb;
+  --ui-card-bg: #ffffff;
+  --ui-card-border: #dbe6f4;
+  --ui-shadow: 0 10px 28px rgba(16, 24, 40, 0.06);
+  --ui-radius: 14px;
+}
+
+body {
+  background: radial-gradient(circle at 0 0, #eef4ff 0%, #f8fbff 36%, #f4f7fb 100%);
+}
+
+#app,
+#root {
+  line-height: 1.55;
+}
+
+.ant-layout,
+.ant-layout-content {
+  background: transparent !important;
+}
+
+.ant-card,
+.ant-statistic,
+.ant-descriptions,
+.ant-table,
+.ant-list-item {
+  border-color: var(--ui-card-border) !important;
+}
+
+.ant-card {
+  border-radius: var(--ui-radius) !important;
+  background: var(--ui-card-bg) !important;
+  box-shadow: var(--ui-shadow);
+}
+
+.ant-card-body {
+  padding: 18px !important;
+}
+
+.ant-btn {
+  border-radius: 10px !important;
+  font-weight: 600;
+}
+
+.ant-input,
+.ant-input-affix-wrapper,
+.ant-select-selector {
+  border-radius: 10px !important;
+}
+
+.ant-statistic-title {
+  font-size: 13px;
+}
+
+.ant-statistic-content {
+  font-size: 24px;
+}
+
+@media (max-width: 768px) {
+  .ant-card-body {
+    padding: 14px !important;
+  }
+
+  .ant-table {
+    font-size: 13px;
+  }
+
+  .ant-btn {
+    min-height: 38px;
+    padding-inline: 14px !important;
+  }
+}
