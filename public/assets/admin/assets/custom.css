@@ -1,0 +1,56 @@
+:root {
+  --admin-bg: #f3f6fb;
+  --admin-panel-bg: #ffffff;
+  --admin-border: #d9e4f2;
+  --admin-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+  --admin-radius: 12px;
+}
+
+body {
+  background: linear-gradient(180deg, #eef5ff 0%, #f9fbff 42%, #f3f6fb 100%);
+}
+
+#root {
+  line-height: 1.55;
+}
+
+.ant-card,
+.arco-card,
+.ant-table,
+.arco-table-container {
+  border-color: var(--admin-border) !important;
+}
+
+.ant-card,
+.arco-card {
+  border-radius: var(--admin-radius) !important;
+  background: var(--admin-panel-bg) !important;
+  box-shadow: var(--admin-shadow);
+}
+
+.ant-btn,
+.arco-btn {
+  border-radius: 10px !important;
+  font-weight: 600;
+}
+
+.ant-input,
+.ant-input-affix-wrapper,
+.ant-select-selector,
+.arco-input-wrapper,
+.arco-select-view {
+  border-radius: 10px !important;
+}
+
+@media (max-width: 768px) {
+  .ant-card-body,
+  .arco-card-body {
+    padding: 14px !important;
+  }
+
+  .ant-btn,
+  .arco-btn {
+    min-height: 38px;
+    padding-inline: 14px !important;
+  }
+}
